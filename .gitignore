@@ -1,0 +1,29 @@
+# Everything is ignored unless listed here: data, images, weights, predictions, logs and the manuscript stay local.
+/*
+!/.gitignore
+!/README.md
+!/requirements-lock.txt
+!/env.ps1
+!/run_all.ps1
+!/followups.ps1
+!/scripts/
+!/src/
+!/data/
+!/results/
+__pycache__/
+*.pyc
+
+# data: only the split tables and the duplicate audit (no images)
+/data/*
+!/data/prepared/
+/data/prepared/*
+!/data/prepared/*.csv
+!/data/prepared/*.json
+
+# results: only small tables
+/results/*
+!/results/*.csv
+!/results/review/
+/results/review/*
+!/results/review/*.csv
+!/results/review/*.json

@@ -1,0 +1,12 @@
+{
+  "test2018": {
+    "n": 1512,
+    "removed": 19,
+    "max_bits": 4
+  },
+  "bcn": {
+    "n": 11982,
+    "removed": 53,
+    "max_bits": 4
+  }
+}
