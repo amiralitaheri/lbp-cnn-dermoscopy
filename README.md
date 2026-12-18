@@ -46,6 +46,7 @@ python src\robust_ci.py                          # robustness confidence interva
 python src\paper_assets.py                       # numbers and figures, to paper\
 python src\paper_v2_assets.py
 python src\paper_v21_assets.py
+python src\figures.py                          # the manuscript figures, to paper\figures_v2.3\
 python src\retrain_check.py                      # optional: same-seed retraining of two models
 ```
 
