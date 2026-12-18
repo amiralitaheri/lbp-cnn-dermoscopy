@@ -2,6 +2,7 @@
 /*
 !/.gitignore
 !/README.md
+!/LICENSE
 !/requirements-lock.txt
 !/env.ps1
 !/run_all.ps1

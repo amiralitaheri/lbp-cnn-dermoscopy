@@ -70,3 +70,8 @@ Images, trained weights and per-image predictions are not in this repository.
 HAM10000 (Tschandl et al., 2018), the ISIC 2018 challenge (Codella et al., 2019) and BCN20000
 (Hernández-Pérez et al., 2024), all from the [ISIC archive](https://www.isic-archive.com). The image IDs, lesion
 IDs and labels in `data/prepared/` come from these datasets and remain under their licences.
+
+## Licence
+
+The code is released under the [MIT License](LICENSE). It does not cover the image IDs, lesion IDs and labels in
+`data/prepared/`, which remain under the licences of the original datasets.
